@@ -72,8 +72,6 @@ Power BI Desktop, DAX, Power Query
 2. Open it in Power BI Desktop (free from the Microsoft Store).
 3. Use the buttons on the first page to move between pages.
 
-A PDF version is in `docs/` if you only want to view the report.
-
 ## Author
 
 **Syed Vaheeb**
